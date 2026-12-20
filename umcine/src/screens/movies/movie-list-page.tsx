@@ -39,7 +39,7 @@ export function MovieListPage() {
   return (
     <main className="mx-auto max-w-[1440px] px-4 pt-6 pb-16 md:px-20">
       <h1 className="mb-5 text-[38px] leading-[44px] font-bold tracking-[-1.71px] text-text-primary">
-        영화 목록
+        지금 인기 있는 영화
       </h1>
       {renderContent()}
       {!moviesQuery.isError && (
