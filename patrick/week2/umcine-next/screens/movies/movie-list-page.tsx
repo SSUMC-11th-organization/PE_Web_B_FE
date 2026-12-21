@@ -59,7 +59,7 @@ export function MovieListPage() {
           <section className="px-12 pt-2 pb-8">
             <div className="flex items-center justify-between mb-6">
               <h1 className="m-0 text-[32px] font-bold tracking-[-0.04em]">
-                영화 목록
+                지금 인기 있는 영화
               </h1>
               <div className="flex gap-2">
                 <button
